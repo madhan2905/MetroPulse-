@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Environment
+.env
+venv/
+.venv/
+
+# Data & Database (Optional: hide if you want users to generate their own)
+cleaned_data/*.db
